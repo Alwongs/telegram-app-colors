@@ -1,0 +1,25 @@
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    height: 100vh;
+}
+.wrapper {  
+    background-color: #ddd;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.monster {
+    background-color: green;
+    border: 4px solid #059;
+    box-shadow: 0 0 1px 1px rgba(0,0,0, 0.7);
+    width: 140px;
+    height: 140px;
+    transition: 0.4s;
+    cursor: pointer;
+}
